@@ -1,4 +1,3 @@
-Welcome to the architecture wiki!
 flowchart TD
     User[End User] --> WebUI[Web UI: HTML/CSS/JS/C#]
     WebUI --> Services[C# Services on IIS]
